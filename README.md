@@ -1,17 +1,17 @@
 # 高中物理竞赛一轮讲义
 
-面向高中物理竞赛一轮教学与系统学习的竞赛讲义，包含知识讲解、例题推导、题图与解答图、可编辑 TikZ 和 LaTeX 源码。另保留二轮讲义及测试资料。
+高中物理竞赛一轮使用的讲义，有知识讲解、例题推导、题图和解答过程图。想调整正文或配图，可以编辑 LaTeX 和 TikZ 源码。仓库也保存了二轮讲义和测试资料。
 
 ## 最新讲义
 
-全书含32章、附录E及高阶A1—A6，共765道例题。每题均有题图和解答内部的可编辑TikZ配图，解答结合图中的变量、方向、区域或边界展开推导。封面署名董兴习、合肥一六八中学、19719272621，不印日期。书前序言已删除，封面后直接进入目录。
+全书有 32 章、附录 E 和高阶 A1—A6，共 765 道例题。每题配有题图，解答中也用可编辑的 TikZ 图说明变量、方向和区域怎样进入推导。封面署名董兴习、合肥一六八中学、19719272621，不印日期。翻过封面即可查看目录。
 
 - [下载讲义PDF](https://github.com/sabercldong/physics-competition-first-round/releases/download/v2026.10.24-no-preface/physics-competition-first-round.pdf)
 - [下载可编辑源码与TikZ](https://github.com/sabercldong/physics-competition-first-round/releases/download/v2026.10.24-no-preface/physics-competition-first-round-sources-tikz.zip)
 - [查看发布版本与附件](https://github.com/sabercldong/physics-competition-first-round/releases/tag/v2026.10.24-no-preface)
 - [修订与验收报告](audit/completeness_20261024/修订与验收报告.md) · [编译说明](audit/completeness_20261024/编译与修订说明.md)
 
-本次继续处理只读检查报告中的提纲式知识段、解答跳步与内容过少的尾页，新增27个教学片段、29幅可编辑TikZ，补齐证明、条件、计算过程和图文衔接。全书结构检查、重点数学核算、编译及分页检查的结果和范围见验收报告。
+这一版补写了原先只列提纲的知识段和解答中省略的步骤，也调整了内容过少的尾页。共新增 27 段讲解和 29 幅可编辑的 TikZ 图。改过哪些证明、计算和配图，以及检查了哪些页面，可查验收报告。
 
 ## 主要内容
 
@@ -41,7 +41,7 @@ git lfs pull
 
 ## 编译说明
 
-主书稿采用 XeLaTeX，依赖完整的中文、TikZ、PGFPlots、tcolorbox 等宏包，活动素材使用随源码提供的相对路径。可直接阅读合订PDF，也可在主项目目录编译：
+主书稿用 XeLaTeX 编译，需要中文排版宏包以及 TikZ、PGFPlots、tcolorbox 等。解压后保留素材与源文件的相对位置。以下命令在主项目目录编译合订本。
 
 ```sh
 cd sample/xes-original/restructured-complete
